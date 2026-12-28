@@ -7,24 +7,21 @@ const baseUrl = import.meta.env.BASE_URL
 const projectData = [
   {
     key: 'jobaxs',
-    image: 'images/projects/jobaxs.jpg',
+    image: 'images/projects/jobaxs.png',
     actions: [
       { labelKey: 'projectWebsite', href: 'https://jobaxs.se/sv', variant: 'primary' },
     ],
   },
   {
     key: 'fiffig',
-    image: 'images/projects/fiffig.jpg',
-    contain: true,
-    backdrop: '#0b0b0b',
+    image: 'images/projects/fiffig.png',
     actions: [
       { labelKey: 'projectSoon', disabled: true },
     ],
   },
   {
     key: 'korkortsfokus',
-    image: 'images/projects/korkortsfokus.jpg',
-    position: 'top',
+    image: 'images/projects/korkortsfokus.png',
     actions: [
       { labelKey: 'projectWebsite', href: 'https://korkortsfokus.se/' },
       { labelKey: 'projectAndroid', href: 'https://play.google.com/store/apps/details?id=se.korkortsfokus.app', variant: 'primary' },
@@ -34,8 +31,6 @@ const projectData = [
   {
     key: 'prisento',
     image: 'images/projects/prisento.png',
-    contain: true,
-    backdrop: '#ffffff',
     actions: [
       { labelKey: 'projectWebsite', href: 'https://prisento.com/' },
       { labelKey: 'projectAndroid', href: 'https://play.google.com/store/apps/details?id=com.prisento.app', variant: 'primary' },
@@ -52,7 +47,7 @@ const projectData = [
   },
   {
     key: 'classicon',
-    image: 'images/projects/classicon.jpg',
+    image: 'images/projects/classicon.png',
     actions: [
       { labelKey: 'projectAndroid', href: 'https://play.google.com/store/apps/details?id=se.dvnoweb.classicon', variant: 'primary' },
       { labelKey: 'projectIos', href: 'https://apps.apple.com/se/app/id6846824031' },
@@ -60,51 +55,18 @@ const projectData = [
   },
   {
     key: 'squishySlize',
-    image: 'images/projects/squishy-slize.jpg',
-    position: 'center 20%',
+    image: 'images/projects/squishy-slize.png',
     actions: [
       { labelKey: 'projectAndroid', href: 'https://play.google.com/store/apps/details?id=se.dvnoweb.squishyslize', variant: 'primary' },
+      { labelKey: 'projectIos', href: 'https://apps.apple.com/se/app/id6848500861' },
     ],
   },
   {
     key: 'clurigo',
-    image: 'images/projects/clurigo.jpg',
-    contain: true,
-    backdrop: '#f4f1ea',
+    image: 'images/projects/clurigo.png',
     actions: [
       { labelKey: 'projectAndroid', href: 'https://play.google.com/store/apps/details?id=se.dvnoweb.clurigo', variant: 'primary' },
-    ],
-  },
-  {
-    key: 'eventBooking',
-    image: 'images/pf6.png',
-    actions: [
-      { labelKey: 'projectGithub', href: 'https://github.com/DVNOWEB' },
-      { labelKey: 'projectLiveDemo', href: 'https://youtu.be/CaN9S1Iy5i8', variant: 'primary' },
-    ],
-  },
-  {
-    key: 'coworking',
-    image: 'images/pf4.png',
-    actions: [
-      { labelKey: 'projectGithub', href: 'https://github.com/DVNOWEB/co_working' },
-      { labelKey: 'projectLiveDemo', href: 'https://www.youtube.com/watch?v=LJeURc3BPMA&t=68s', variant: 'primary' },
-    ],
-  },
-  {
-    key: 'portfolio',
-    image: 'images/pf1.png',
-    actions: [
-      { labelKey: 'projectGithub', href: 'https://github.com/DVNOWEB/Portfolio.git' },
-      { labelKey: 'projectLiveDemo', href: 'https://danozaganjor.com/#webdeveloper', variant: 'primary' },
-    ],
-  },
-  {
-    key: 'shoppingCart',
-    image: 'images/pf2.png',
-    actions: [
-      { labelKey: 'projectGithub', href: 'https://github.com/DVNOWEB/webshop_project' },
-      { labelKey: 'projectLiveDemo', href: 'https://youtu.be/AJE2hXOU41w', variant: 'primary' },
+      { labelKey: 'projectIos', href: 'https://apps.apple.com/se/app/id6851693109' },
     ],
   },
 ]
@@ -116,7 +78,7 @@ const Portfolio = () => {
       <h2>{t('portfolioH2')}</h2>
 
       <div className="container portfolio__container">
-        {projectData.map(({ key, image, contain, backdrop, position, actions }) => {
+        {projectData.map(({ key, image, actions }) => {
           const title = t(`projects.${key}.title`)
           const previewLink = actions.find(({ href }) => href)?.href
           const picture = (
@@ -124,14 +86,13 @@ const Portfolio = () => {
               src={`${baseUrl}${image}`}
               alt={title}
               loading="lazy"
-              style={{ objectFit: contain ? 'contain' : 'cover', objectPosition: position }}
             />
           )
 
           return (
             <article key={key} className="portfolio__item">
               <div className="portfolio__item-image">
-                <div className="portfolio__item-picture" style={{ background: backdrop }}>
+                <div className="portfolio__item-picture">
                   {previewLink ? (
                     <a href={previewLink} target="_blank" rel="noreferrer">
                       {picture}

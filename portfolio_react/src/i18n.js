@@ -84,8 +84,6 @@ i18n
           // Portfolio
           portfolioSpan: 'Utvalda projekt',
           portfolioH2: 'Projekt',
-          projectLiveDemo: 'Se projekt',
-          projectGithub: 'GitHub',
           projectIos: 'App Store',
           projectWebsite: 'Webbplats',
           projectSoon: 'Kommer snart',
@@ -122,22 +120,6 @@ i18n
             prisento: {
               title: 'Prisento',
               description: 'En mobilapp för iOS och Android med fokus på intuitiv navigering och en smidig användarupplevelse.',
-            },
-            eventBooking: {
-              title: 'Fullstack-app för eventbokning',
-              description: 'En bokningsplattform byggd med Next.js, TypeScript, Convex, Stripe, Clerk och Tailwind CSS.',
-            },
-            coworking: {
-              title: 'Bokning för coworking',
-              description: 'Ett fullstack-projekt för bokningar, byggt med Next.js, React, Tailwind CSS, Prisma, MongoDB och NextAuth.',
-            },
-            portfolio: {
-              title: 'Min React-portfolio',
-              description: 'En ren och personlig portfolio byggd med React, JavaScript och CSS.',
-            },
-            shoppingCart: {
-              title: 'Kundvagn',
-              description: 'En enkel och tydlig kundvagn byggd med React, TypeScript och Context API.',
             },
           },
           // Testimonials
@@ -262,8 +244,6 @@ i18n
           // Portfolio
           portfolioSpan: 'Selected work',
           portfolioH2: 'Projects',
-          projectLiveDemo: 'View project',
-          projectGithub: 'GitHub',
           projectIos: 'App Store',
           projectWebsite: 'Website',
           projectSoon: 'Coming soon',
@@ -300,22 +280,6 @@ i18n
             prisento: {
               title: 'Prisento',
               description: 'A mobile app for iOS and Android with intuitive navigation and a smooth user experience.',
-            },
-            eventBooking: {
-              title: 'Full-stack event booking app',
-              description: 'A booking platform built with Next.js, TypeScript, Convex, Stripe, Clerk, and Tailwind CSS.',
-            },
-            coworking: {
-              title: 'Coworking booking platform',
-              description: 'A full-stack booking project built with Next.js, React, Tailwind CSS, Prisma, MongoDB, and NextAuth.',
-            },
-            portfolio: {
-              title: 'My React portfolio',
-              description: 'A clean and personal portfolio built with React, JavaScript, and CSS.',
-            },
-            shoppingCart: {
-              title: 'Shopping cart',
-              description: 'A simple and clear shopping cart built with React, TypeScript, and the Context API.',
             },
           },
           // Testimonials
