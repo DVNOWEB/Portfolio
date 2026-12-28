@@ -2,111 +2,109 @@ import './Portfolio.css'
 import { useTranslation } from 'react-i18next'
 
 const baseUrl = import.meta.env.BASE_URL
-const IMG1 = `${baseUrl}images/pf1.png`
-const IMG2 = `${baseUrl}images/pf2.png`
-const IMG3 = `${baseUrl}images/pf3.jpeg`
-const IMG4 = `${baseUrl}images/pf4.png`
-const IMG5 = `${baseUrl}images/pf5.jpeg`
-const IMG6 = `${baseUrl}images/pf6.png`
 
-// Array with data for the projects
+// The projects in the order they are shown
 const projectData = [
   {
-    id: 1,
-    image: IMG3,
-    titleKey: 'projects.jobaxs.title',
-    descriptionKey: 'projects.jobaxs.description',
+    key: 'jobaxs',
+    image: 'images/projects/jobaxs.jpg',
     actions: [
-      {
-        labelKey: 'projectLiveDemo',
-        href: 'https://jobaxs.se/sv',
-        variant: 'primary',
-      },
+      { labelKey: 'projectWebsite', href: 'https://jobaxs.se/sv', variant: 'primary' },
     ],
   },
   {
-    id: 2,
-    image: IMG5,
-    titleKey: 'projects.prisento.title',
-    descriptionKey: 'projects.prisento.description',
+    key: 'fiffig',
+    image: 'images/projects/fiffig.jpg',
+    contain: true,
+    backdrop: '#0b0b0b',
     actions: [
-      {
-        labelKey: 'projectIos',
-        href: 'https://apps.apple.com/se/app/prisento/id6759288718',
-      },
-      {
-        labelKey: 'projectAndroid',
-        href: 'https://play.google.com/store/apps/details?id=com.prisento.app',
-        variant: 'primary',
-      },
+      { labelKey: 'projectSoon', disabled: true },
     ],
   },
   {
-    id: 3,
-    image: IMG6,
-    titleKey: 'projects.eventBooking.title',
-    descriptionKey: 'projects.eventBooking.description',
+    key: 'korkortsfokus',
+    image: 'images/projects/korkortsfokus.jpg',
+    position: 'top',
     actions: [
-      {
-        labelKey: 'projectGithub',
-        href: 'https://github.com/DVNOWEB',
-      },
-      {
-        labelKey: 'projectLiveDemo',
-        href: 'https://youtu.be/CaN9S1Iy5i8',
-        variant: 'primary',
-      },
+      { labelKey: 'projectWebsite', href: 'https://korkortsfokus.se/' },
+      { labelKey: 'projectAndroid', href: 'https://play.google.com/store/apps/details?id=se.korkortsfokus.app', variant: 'primary' },
+      { labelKey: 'projectIos', href: 'https://apps.apple.com/se/app/id6845550759' },
     ],
   },
   {
-    id: 4,
-    image: IMG4,
-    titleKey: 'projects.coworking.title',
-    descriptionKey: 'projects.coworking.description',
+    key: 'prisento',
+    image: 'images/projects/prisento.png',
+    contain: true,
+    backdrop: '#ffffff',
     actions: [
-      {
-        labelKey: 'projectGithub',
-        href: 'https://github.com/DVNOWEB/co_working',
-      },
-      {
-        labelKey: 'projectLiveDemo',
-        href: 'https://www.youtube.com/watch?v=LJeURc3BPMA&t=68s',
-        variant: 'primary',
-      },
+      { labelKey: 'projectWebsite', href: 'https://prisento.com/' },
+      { labelKey: 'projectAndroid', href: 'https://play.google.com/store/apps/details?id=com.prisento.app', variant: 'primary' },
+      { labelKey: 'projectIos', href: 'https://apps.apple.com/se/app/prisento/id6759288718' },
     ],
   },
   {
-    id: 5,
-    image: IMG1,
-    titleKey: 'projects.portfolio.title',
-    descriptionKey: 'projects.portfolio.description',
+    key: 'ludo',
+    image: 'images/projects/ludo.jpg',
     actions: [
-      {
-        labelKey: 'projectGithub',
-        href: 'https://github.com/DVNOWEB/Portfolio.git',
-      },
-      {
-        labelKey: 'projectLiveDemo',
-        href: 'https://danozaganjor.com/#webdeveloper',
-        variant: 'primary',
-      },
+      { labelKey: 'projectAndroid', href: 'https://play.google.com/store/apps/details?id=com.dvnoweb.ludojatzi', variant: 'primary' },
+      { labelKey: 'projectIos', href: 'https://apps.apple.com/se/app/ludo-yatzi/id6841343506' },
     ],
   },
   {
-    id: 6,
-    image: IMG2,
-    titleKey: 'projects.shoppingCart.title',
-    descriptionKey: 'projects.shoppingCart.description',
+    key: 'classicon',
+    image: 'images/projects/classicon.jpg',
     actions: [
-      {
-        labelKey: 'projectGithub',
-        href: 'https://github.com/DVNOWEB/webshop_project',
-      },
-      {
-        labelKey: 'projectLiveDemo',
-        href: 'https://youtu.be/AJE2hXOU41w',
-        variant: 'primary',
-      },
+      { labelKey: 'projectAndroid', href: 'https://play.google.com/store/apps/details?id=se.dvnoweb.classicon', variant: 'primary' },
+      { labelKey: 'projectIos', href: 'https://apps.apple.com/se/app/id6846824031' },
+    ],
+  },
+  {
+    key: 'squishySlize',
+    image: 'images/projects/squishy-slize.jpg',
+    position: 'center 20%',
+    actions: [
+      { labelKey: 'projectAndroid', href: 'https://play.google.com/store/apps/details?id=se.dvnoweb.squishyslize', variant: 'primary' },
+    ],
+  },
+  {
+    key: 'clurigo',
+    image: 'images/projects/clurigo.jpg',
+    contain: true,
+    backdrop: '#f4f1ea',
+    actions: [
+      { labelKey: 'projectAndroid', href: 'https://play.google.com/store/apps/details?id=se.dvnoweb.clurigo', variant: 'primary' },
+    ],
+  },
+  {
+    key: 'eventBooking',
+    image: 'images/pf6.png',
+    actions: [
+      { labelKey: 'projectGithub', href: 'https://github.com/DVNOWEB' },
+      { labelKey: 'projectLiveDemo', href: 'https://youtu.be/CaN9S1Iy5i8', variant: 'primary' },
+    ],
+  },
+  {
+    key: 'coworking',
+    image: 'images/pf4.png',
+    actions: [
+      { labelKey: 'projectGithub', href: 'https://github.com/DVNOWEB/co_working' },
+      { labelKey: 'projectLiveDemo', href: 'https://www.youtube.com/watch?v=LJeURc3BPMA&t=68s', variant: 'primary' },
+    ],
+  },
+  {
+    key: 'portfolio',
+    image: 'images/pf1.png',
+    actions: [
+      { labelKey: 'projectGithub', href: 'https://github.com/DVNOWEB/Portfolio.git' },
+      { labelKey: 'projectLiveDemo', href: 'https://danozaganjor.com/#webdeveloper', variant: 'primary' },
+    ],
+  },
+  {
+    key: 'shoppingCart',
+    image: 'images/pf2.png',
+    actions: [
+      { labelKey: 'projectGithub', href: 'https://github.com/DVNOWEB/webshop_project' },
+      { labelKey: 'projectLiveDemo', href: 'https://youtu.be/AJE2hXOU41w', variant: 'primary' },
     ],
   },
 ]
@@ -118,24 +116,33 @@ const Portfolio = () => {
       <h2>{t('portfolioH2')}</h2>
 
       <div className="container portfolio__container">
-        {projectData.map(({ id, image, titleKey, descriptionKey, actions }) => {
-          const title = t(titleKey)
-          const description = t(descriptionKey)
+        {projectData.map(({ key, image, contain, backdrop, position, actions }) => {
+          const title = t(`projects.${key}.title`)
           const previewLink = actions.find(({ href }) => href)?.href
+          const picture = (
+            <img
+              src={`${baseUrl}${image}`}
+              alt={title}
+              loading="lazy"
+              style={{ objectFit: contain ? 'contain' : 'cover', objectPosition: position }}
+            />
+          )
 
           return (
-            <article key={id} className="portfolio__item">
+            <article key={key} className="portfolio__item">
               <div className="portfolio__item-image">
-                {previewLink ? (
-                  <a href={previewLink} target="_blank" rel="noreferrer">
-                    <img src={image} alt={title} />
-                  </a>
-                ) : (
-                  <img src={image} alt={title} />
-                )}
+                <div className="portfolio__item-picture" style={{ background: backdrop }}>
+                  {previewLink ? (
+                    <a href={previewLink} target="_blank" rel="noreferrer">
+                      {picture}
+                    </a>
+                  ) : (
+                    picture
+                  )}
+                </div>
 
                 <h3>{title}</h3>
-                <p className="p_description">{description}</p>
+                <p className="p_description">{t(`projects.${key}.description`)}</p>
               </div>
 
               <div className="portfolio__item-cta">

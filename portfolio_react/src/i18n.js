@@ -86,15 +86,41 @@ i18n
           portfolioH2: 'Projekt',
           projectLiveDemo: 'Se projekt',
           projectGithub: 'GitHub',
-          projectIos: 'iOS',
-          projectAndroid: 'Android',
+          projectIos: 'App Store',
+          projectWebsite: 'Webbplats',
+          projectSoon: 'Kommer snart',
+          projectAndroid: 'Google Play',
           projects: {
+            fiffig: {
+              title: 'FiffigAI',
+              description: 'En datorapp för Mac och Windows som städar datorn och sorterar filer, kvitton och bilder utan att skicka dem till molnet.',
+            },
+            korkortsfokus: {
+              title: 'Körkortsfokus',
+              description: 'Körkortsteori i mobilen med övningsfrågor, slutprov och vägmärken för Sverige, Norge, Danmark och Finland.',
+            },
+            ludo: {
+              title: 'Ludo & Yatzi',
+              description: 'Tre familjespel i en app: Ludo, Yatzy och Amazing Race.',
+            },
+            classicon: {
+              title: 'Classicon',
+              description: 'Ett brädspel för hela familjen med städer, hus och tärningar.',
+            },
+            squishySlize: {
+              title: 'Squishy Slize',
+              description: 'Ett glatt pussel med färgglada, mjuka figurer.',
+            },
+            clurigo: {
+              title: 'CluriGO',
+              description: 'Elva sorters pussel i en app, nytt varje dag.',
+            },
             jobaxs: {
               title: 'JobAXS',
               description: 'En modern rekryterings- och jobbplattform med tydliga flöden för kandidater och arbetsgivare.',
             },
             prisento: {
-              title: 'Prisento App',
+              title: 'Prisento',
               description: 'En mobilapp för iOS och Android med fokus på intuitiv navigering och en smidig användarupplevelse.',
             },
             eventBooking: {
@@ -238,15 +264,41 @@ i18n
           portfolioH2: 'Projects',
           projectLiveDemo: 'View project',
           projectGithub: 'GitHub',
-          projectIos: 'iOS',
-          projectAndroid: 'Android',
+          projectIos: 'App Store',
+          projectWebsite: 'Website',
+          projectSoon: 'Coming soon',
+          projectAndroid: 'Google Play',
           projects: {
+            fiffig: {
+              title: 'FiffigAI',
+              description: 'A desktop app for Mac and Windows that tidies your computer and sorts files, receipts and photos without sending them to the cloud.',
+            },
+            korkortsfokus: {
+              title: 'Körkortsfokus',
+              description: 'Driving theory on your phone with practice questions, mock tests and road signs for Sweden, Norway, Denmark and Finland.',
+            },
+            ludo: {
+              title: 'Ludo & Yatzi',
+              description: 'Three family games in one app: Ludo, Yatzy and Amazing Race.',
+            },
+            classicon: {
+              title: 'Classicon',
+              description: 'A board game for the whole family with cities, houses and dice.',
+            },
+            squishySlize: {
+              title: 'Squishy Slize',
+              description: 'A cheerful puzzle with colourful, squishy figures.',
+            },
+            clurigo: {
+              title: 'CluriGO',
+              description: 'Eleven kinds of puzzle in one app, new every day.',
+            },
             jobaxs: {
               title: 'JobAXS',
               description: 'A modern recruitment and job platform with clear flows for candidates and employers.',
             },
             prisento: {
-              title: 'Prisento App',
+              title: 'Prisento',
               description: 'A mobile app for iOS and Android with intuitive navigation and a smooth user experience.',
             },
             eventBooking: {
